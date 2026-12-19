@@ -1,5 +1,7 @@
 # woojundev/homebrew-tap
 
 ```sh
-brew install --cask woojundev/tap/1peek
+brew tap woojundev/tap
+brew trust woojundev/tap
+brew install --cask 1peek
 ```
