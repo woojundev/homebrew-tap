@@ -1,8 +1,8 @@
 # Template for woojundev/homebrew-tap Casks/1peek.rb.
 # The release workflow fills in version and sha256 when a release is published.
 cask "1peek" do
-  version "0.2.1"
-  sha256 "6c0d6721e727fea370f6ff3268b7be1061c9b1f4e272f168708464f01d6e9325"
+  version "0.2.2"
+  sha256 "bc3ed16bd096f652cf2b1eead0fe5847a841590bb23f788becf347d33fcc4f3f"
 
   url "https://github.com/woojundev/1peek/releases/download/v#{version}/1Peek_#{version}_universal.dmg"
   name "1Peek"
